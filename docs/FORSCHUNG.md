@@ -20,3 +20,13 @@
 | Selbst gewählte Wiederholung hilft, wenn Lernende Unsicheres auswählen | Kornell & Metcalfe 2006, J. Exp. Psychol. Learn. Mem. Cogn. 32(3), 609–622 https://doi.org/10.1037/0278-7393.32.3.609 | „Merken“ an jeder Frage, Runde „Nur gemerkte Fragen“ im Üben; Vorbild Merkliste bei Studyflix |
 | Mehrere kurze, verteilte Einheiten behalten besser als eine lange | Cepeda et al. 2006, Psychol. Bull. 132(3), 354–380 https://doi.org/10.1037/0033-2909.132.3.354 | Option „Lektionslänge“ (4/6/10 Abfragefragen), Standard 6 |
 | Wort + bewegtes Bild (Erklärvideo) als Ergänzung | Mayer, Multimedia-Prinzipien (s. oben) | Option „Erklärvideos“: nur Link zur YouTube-Suche je Kapitel, nichts eingebettet, Hinweis „nicht geprüft“; Vorbild Studyflix/Kurzgesagt |
+
+## Nächste Ausbau-Ideen (Recherche 29.11.2026)
+Bewertung nach Dunlosky et al. 2013 (PSPI) und Meta-Analyse Donoghue & Hattie 2021: hohe Wirkung haben Abrufen (Practice Testing) und verteiltes Lernen, mittlere Interleaving, Elaboratives Fragen und Selbsterklärung; Markieren und Wiederlesen wirken kaum.
+1. **Interleaving-Runde über Themen** (z. B. Strahlentherapie + Elektrotechnik gemischt, nur bereits gelernte Kapitel) – mittlere Evidenz, wenig Aufwand.
+2. **Rechenaufgaben mit Zahlenvariation** (gleiche Formel, neue Werte, Einheitenprüfung) für Elektrotechnik/Physik – Übertrag auf Matura-Rechenaufgaben.
+3. **Fehlerheft**: alle falsch beantworteten Fragen mit eigener Notiz „Warum falsch“, exportierbar als PDF für die Matura.
+4. **Lernplan bis zum Prüfungstermin** (Kalender: Tage × Kapitel, aus FSRS-Fälligkeiten), Erinnerung per Kalenderdatei (.ics) statt Push.
+5. **Hochgeladene Themen teilen** (Export-Datei an Freunde, Import per Datei) – ohne Server.
+6. **Vorlesen der Kapitel** durch die gewählte Lehrerin (Web Speech API, schon für Stimmenprobe vorhanden).
+Quellen: Dunlosky et al. 2013, https://www.psychologicalscience.org/journals/pspi/1529100612453266/ ; Donoghue & Hattie 2021, https://www.doi.org/10.3389/feduc.2021.581216 ; Knowunity (App-Store-Beschreibung, KI-Tutor, Lernzettel aus Unterlagen), https://apps.apple.com/app/id1484296272

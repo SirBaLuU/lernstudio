@@ -20,4 +20,4 @@ jobs:
       - name: Server starten
         run: python3 -m http.server 8000 >/dev/null 2>&1 &
       - name: Smoke-Test
-        run: node tests/smoke.js
+        run: npm test

@@ -1,14 +1,14 @@
 {
   "name": "lernstudio",
   "version": "1.0.0",
-  "description": "Statische Lernseite für den HTL-Unterricht (GitHub Pages). Kurze Lektionen (Vortest → Lesen → Abfrage), Wiederholung nach Plan, Karteikarten, freies Üben und Testsimulation. Fortschritt bleibt im Browser (localStorage), kein Server, kein Login.",
+  "description": "Statische Lernseite f\u00fcr den HTL-Unterricht (GitHub Pages). Kurze Lektionen (Vortest \u2192 Lesen \u2192 Abfrage), Wiederholung nach Plan, Karteikarten, freies \u00dcben und Testsimulation. Fortschritt bleibt im Browser (localStorage), kein Server, kein Login.",
   "main": "app.js",
   "directories": {
     "doc": "docs",
     "test": "tests"
   },
   "scripts": {
-    "test": "node tests/smoke.js"
+    "test": "node tests/smoke.js && node tests/spiele.js && node tests/erklaer.js && node tests/upload.js && node tests/merge.js"
   },
   "keywords": [],
   "author": "",
