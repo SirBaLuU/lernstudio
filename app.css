@@ -772,3 +772,12 @@ a.topic.add .btn{justify-self:start}
 .rv.in{opacity:1;transform:none}
 button:not(:disabled):active,.btn:active,a.topic:active{transform:scale(.97);transition:transform .08s}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* Themenbilder */
+.topic .tart{display:block;margin:-6px -6px 4px;height:96px}
+.topic .tart svg{display:block;width:100%;height:96px;stroke:var(--tc,var(--accent));stroke-width:2.4;opacity:.9}
+.topic .tart .tl{stroke-width:3.2}
+.topic.rv .tart path,.topic.rv .tart circle,.topic.rv .tart rect{stroke-dasharray:600;stroke-dashoffset:600}
+.topic.rv.in .tart path,.topic.rv.in .tart circle,.topic.rv.in .tart rect{stroke-dashoffset:0;transition:stroke-dashoffset 1.6s cubic-bezier(.3,.7,.2,1) .15s}
+.topic:hover .tart svg{opacity:1}
+@media (prefers-reduced-motion:reduce){.topic.rv .tart path,.topic.rv .tart circle,.topic.rv .tart rect{stroke-dashoffset:0}}

@@ -137,6 +137,15 @@ let WANT = location.hash.slice(1);
 function parse() { const h = decodeURIComponent(WANT); if (!h || h === 'home') return { view: 'home' }; if (h === 'optionen') return { view: 'optionen' }; if (h === 'neu') return { view: 'neu' }; const [slug, v] = h.split('/'); return { slug, view: ['start', 'lektion', 'erklaeren', 'pruefung', 'lernen', 'karten', 'quiz', 'spiele', 'statistik'].includes(v) ? v : 'start' }; }
 function go(path) { WANT = path; let moved = false; try { if (location.hash !== '#' + path) { location.hash = path; moved = location.hash === '#' + path; } } catch (e) { } if (!moved) route(); }
 const tgo = v => go(T.slug + '/' + v);
+/* Themenbilder: eigene Linienzeichnungen aus dem jeweiligen Fach (kein Fremdbild), zeichnen sich beim Erscheinen */
+const TART = {
+  strahlentherapie: '<path d="M40 86a120 120 0 0 1 240 0"/><path d="M160 14v18"/><rect x="138" y="2" width="44" height="14" rx="4"/><path class="tl" d="M160 32 132 78M160 32l28 46M160 32v50"/><circle cx="160" cy="80" r="7"/><path d="M110 86h100"/>',
+  chromatographie: '<path d="M8 86h304"/><path class="tl" d="M8 84c30 0 34-2 44-2s10-56 18-56 8 56 18 56 18 0 28 0 8-34 14-34 6 34 14 34 22 0 30 0 6-70 14-70 8 70 16 70 30 0 40 0 6-22 12-22 6 22 12 22h40"/>',
+  elektrotechnik: '<path d="M40 20h80m40 0h120v62H40V20"/><path d="M120 10v20M128 14v12"/><path class="tl" d="M150 82l8-12 10 24 10-24 10 24 10-24 10 24 8-12"/><circle cx="280" cy="51" r="14"/><path d="M270 41l20 20M290 41l-20 20"/><path d="M40 20v62"/>',
+  'deutsch-textsorten': '<path d="M30 30c-10 4-14 12-14 22h14v16H14V52M64 30c-10 4-14 12-14 22h14v16H48V52"/><path class="tl" d="M92 30h200M92 46h176M92 62h200M92 78h120"/>',
+  wahrscheinlichkeit: '<path d="M8 88h304"/><path d="M60 88V70h24v18M84 88V48h24v40M108 88V24h24v64M132 88V14h24v74M156 88V24h24v64M180 88V48h24v40M204 88V70h24v18"/><path class="tl" d="M20 86c40 0 60-4 80-30s30-46 60-46 40 20 60 46 40 30 80 30"/>'
+};
+const tart = slug => `<svg viewBox="0 0 320 96" fill="none" stroke-linecap="round" stroke-linejoin="round">${TART[slug] || '<path d="M40 20h110v66H40zM170 20h110v66H170z"/><path class="tl" d="M58 40h74M58 56h60M188 40h74M188 56h52"/>'}</svg>`;
 // Einblenden beim Scrollen (wie Produktseiten): nur Elemente unterhalb des sichtbaren Bereichs, nur mit Bewegung erlaubt
 let RIO = null;
 function reveal(root) {
@@ -173,6 +182,7 @@ RENDER.home = el => {
   </section>
   <div class="topics">${TOPICS.map(t => { const p = prog(t); return `
     <button class="topic" style="--tc:${esc(t.accent)}" data-t="${esc(t.slug)}">
+      <span class="tart" aria-hidden="true">${tart(t.slug)}</span>
       <span class="fach">${esc(t.fach)}</span><h2>${esc(t.title)}</h2><p>${esc(t.desc)}</p>
       <div class="foot"><span class="num">${t.chapters} Kapitel, ${t.count} Fragen</span><span class="num">${Math.round(p.p * 100)} % gemeistert</span></div>
       <div class="bar"><i style="--w:${p.p * 100}%"></i></div>
